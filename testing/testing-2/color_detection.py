@@ -1,6 +1,6 @@
 import cv2
 
-path_foto = "foto.jpg" #SESUAIKAN DENGAN NAMA FILE FOTO YANG ADA DI FOLDER.
+path_foto = "dasar1_temp+30.jpg" #SESUAIKAN DENGAN NAMA FILE FOTO YANG ADA DI FOLDER.
 gambar_original = cv2.imread(path_foto)
 gambar_kompres = cv2.resize(gambar_original, None, fx=0.15, fy=0.15)
 
